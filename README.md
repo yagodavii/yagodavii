@@ -21,6 +21,10 @@ Node.js, Java (Collections, Generics, Streams, Lambda e Exceções), Spring Boot
 
 PostgreSQL, MongoDB, JPA e Prisma ORM
 
+**Mensageria:**
+
+Apache Kafka e RabbitMQ
+
 **Arquitetura e Integrações:**
 
 APIs REST, Webhooks, Microsserviços, Sistemas Distribuídos, Integrações entre Sistemas, Arquitetura de Software, SOLID, Design Patterns, MVC e Clean Code
