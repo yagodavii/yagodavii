@@ -4,7 +4,7 @@ Bem-vindo ao meu perfil no GitHub!
 
 Sou **Tech Lead**, com atuação hands-on em desenvolvimento backend, arquitetura de software, integrações, automações e Inteligência Artificial.
 
-Trabalho principalmente com **Node.js, Java, Spring Boot, JPA, TypeScript, Python, PostgreSQL, APIs REST e soluções com IA Generativa**, além de **AWS (Lambda, S3, SQS, SNS), Docker, Kubernetes, Cloudflare e testes automatizados (JUnit, Mockito, Testcontainers e WireMock)**, participando desde o desenvolvimento até decisões de arquitetura, Code Review, observabilidade e evolução técnica das soluções.
+Trabalho principalmente com **Node.js, Java 17, Spring Boot, JPA, TypeScript, Python, PostgreSQL, APIs REST e soluções com IA Generativa**, além de **AWS (Lambda, S3, SQS, SNS), Docker, Kubernetes, Cloudflare e testes automatizados (JUnit, Mockito, Testcontainers e WireMock)**, participando desde o desenvolvimento até decisões de arquitetura, Code Review, observabilidade e evolução técnica das soluções.
 
 Aqui você encontrará projetos relacionados a backend, integrações entre sistemas, automação de processos, APIs e aplicações utilizando Inteligência Artificial.
 
@@ -15,7 +15,7 @@ Aqui você encontrará projetos relacionados a backend, integrações entre sist
 
 **Back-end:**
 
-Node.js, Java (Collections, Generics, Streams, Lambda e Exceções), Spring Boot, Express.js, TypeScript, JavaScript, Python e APIs REST
+Node.js, Java 17 (Collections, Generics, Streams, Lambda e Exceções), Spring Boot, Express.js, TypeScript, JavaScript, Python e APIs REST
 
 **Bancos de dados:**
 
